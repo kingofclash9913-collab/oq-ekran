@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telefon prank</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: white;
+      overflow: hidden;
+    }
+
+    #screen {
+      width: 100%;
+      height: 100%;
+      background: white;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="screen"></div>
+
+  <script>
+    // Sahifa ochilganda oq ekran
+    document.documentElement.style.background = "white";
+    document.body.style.background = "white";
+
+    // 5 daqiqadan keyin oddiy xabar
+    setTimeout(() => {
+      document.body.innerHTML = `
+        <div style="
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          height:100vh;
+          font-family:Arial;
+          text-align:center;
+        ">
+          <div>
+            <h2>😂 Prank tugadi</h2>
+            <p>Telefoningizga hech qanday zarar yetkazilmadi.</p>
+          </div>
+        </div>
+      `;
+    }, 5 * 60 * 1000);
+  </script>
+</body>
+</html>
